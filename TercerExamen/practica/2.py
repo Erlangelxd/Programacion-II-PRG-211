@@ -1,12 +1,12 @@
-def mostrar_errores():
-    with(open("/home/erlan/Documentos/Programacion-II-PRG211/TercerExamen/practica/servidorlog.txt", "r")) as archivo:
+def mostrar_errores(archivo):
+    with(open(archivo, "r")) as file:
         c = 0
-        for linea in archivo:
-            V = linea.split(" ")
+        for linea in file:
+            V = linea.strip().split(" ")
             if V[0] == "ERROR":
                 c += 1
                 print(linea)
-        print(f"Se encontraron {c} errores")
-        
-mostrar_errores()
-        
+    print(f"Se encontraron {c} errores")
+
+archivo = "/home/erlan/Documentos/Programacion-II-PRG211/TercerExamen/practica/servidorlog.txt"
+mostrar_errores(archivo)

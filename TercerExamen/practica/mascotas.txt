@@ -1,0 +1,4 @@
+nombre,especie,edad,peso
+Firulais,Pastor Aleman,3,25
+Cachuchin,Cachuchin,5,10
+Max,Labrador,6,20
