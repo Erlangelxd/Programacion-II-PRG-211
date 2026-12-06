@@ -1,0 +1,4 @@
+MARCA,PLACA,COLOR,AÑO
+Mercedez,123-ABC,Verde,2000
+Toyota,456-XYZ,Blanco,1990
+King Long,789-XDD,Negro,2026
